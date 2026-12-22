@@ -9,10 +9,23 @@ Autor: Alberto-Ionuț Mitroi
 | Fișier | Rol |
 |---|---|
 | `traducere_ro_en.ipynb` | tot experimentul: date, modele, antrenare, evaluare, figuri |
+| `raport.docx` | raportul tehnic |
+| `prezentare.pptx` | prezentarea de 15 minute, cu note de vorbit |
 | `rezultate/` | tabelele și figurile generate de notebook |
+| `verificare_scurgere.py` | măsoară suprapunerea dintre antrenare și test la o împărțire obișnuită |
 | `requirements.txt` | versiunile folosite |
 
 Se compară trei modele antrenate pe aceleași date: un RNN cu atenție (referință), un Transformer cu 4 capete de atenție și același Transformer cu un singur cap.
+
+## Rezultate
+
+| Model | Parametri | BLEU pe test |
+|---|---|---|
+| RNN cu atenție | 2,22 M | 29,8 ± 0,7 |
+| Transformer, 4 capete | 2,25 M | 28,9 ± 0,5 |
+| Transformer, 1 cap | 2,25 M | 28,0 ± 0,7 |
+
+Medie și abatere standard pe 3 rulări. Diferențele sunt mici, deci arată tendințe. Un singur cuvânt necunoscut în propoziție reduce BLEU la aproximativ jumătate, indiferent de model.
 
 ## Rulare
 
@@ -27,6 +40,8 @@ python3.13 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace traducere_ro_en.ipynb
 ```
+
+Rularea completă durează aproximativ 20 de minute pe procesorul unui Mac M5.
 
 Dacă descărcarea datelor eșuează, `ron-eng.zip` se ia manual de pe http://www.manythings.org/anki/ și se pune în `date/`.
 
