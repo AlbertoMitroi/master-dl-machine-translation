@@ -30,7 +30,7 @@ Medie și abatere standard pe 3 rulări. Diferențele sunt mici, deci arată ten
 ## Rulare
 
 ### Google Colab
-Se deschide notebook-ul, apoi Runtime → Run all. Datele se descarcă singure.
+Se deschide [notebook-ul în Colab](https://colab.research.google.com/github/AlbertoMitroi/master-dl-machine-translation/blob/main/traducere_ro_en.ipynb), apoi Runtime → Run all. Datele se descarcă singure.
 
 ### Local
 Necesită Python 3.13.
