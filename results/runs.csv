@@ -1,0 +1,10 @@
+model,seed,parameters,bleu,val_loss,epochs,seconds
+RNN with attention,1,2216294,29.81,1.7994,13,122
+RNN with attention,2,2216294,30.45,1.8064,12,82
+RNN with attention,3,2216294,29.13,1.7979,12,76
+"Transformer, 4 heads",1,2246246,28.47,1.9871,15,105
+"Transformer, 4 heads",2,2246246,28.81,1.9853,16,123
+"Transformer, 4 heads",3,2246246,29.47,1.9706,16,123
+"Transformer, 1 head",1,2246246,27.81,2.0296,16,122
+"Transformer, 1 head",2,2246246,27.45,2.0464,19,164
+"Transformer, 1 head",3,2246246,28.81,2.0406,18,147

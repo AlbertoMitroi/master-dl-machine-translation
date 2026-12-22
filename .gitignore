@@ -2,5 +2,5 @@
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
-# Setul de date se descarcă automat din notebook
-date/
+# The dataset is downloaded automatically by the notebook
+data/

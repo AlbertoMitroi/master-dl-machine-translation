@@ -1,0 +1,4 @@
+Model,Parameters,BLEU (test),Validation loss,Epochs,Training time
+RNN with attention,2.22 M,29.8 ± 0.7,1.801,12,93 s
+"Transformer, 4 heads",2.25 M,28.9 ± 0.5,1.981,16,117 s
+"Transformer, 1 head",2.25 M,28.0 ± 0.7,2.039,18,144 s
