@@ -1,8 +1,11 @@
 # Romanian → English Machine Translation with a Transformer Built from Scratch
 
-Project for the Deep Learning course 2026-2027, University of Craiova, topic 19 (5.1 Machine Translation).
+Project for the Deep Learning course 2026-2027, topic 19 (5.1 Machine Translation).
 
 Author: Alberto-Ionuț Mitroi
+
+Faculty of Automation, Computers and Electronics, Craiova\
+Artificial Intelligence and Applied Computing
 
 ## Contents
 
